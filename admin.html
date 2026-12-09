@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Admin · Fleeto</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Syne:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/dashboard.css?v=10">
+  <link rel="stylesheet" href="css/screens.css?v=1">
+  <link rel="stylesheet" href="css/admin.css">
+  <script src="js/config.js"></script>
+  <script src="js/admin.bundle.js" defer></script>
+</head>
+<body class="admin-page">
+  <header class="admin-top">
+    <div class="brand-left"><a class="wordmark" href="index.html">fleeto<span class="brand-period">.</span></a><span class="admin-pill">ADMIN</span></div>
+    <div class="who"><span id="who"></span><button class="out" id="sign-out" type="button">Sign out</button></div>
+  </header>
+  <main class="content" id="main" tabindex="-1"><p class="muted-cell" id="boot">Loading signups…</p></main>
+  <dialog class="screen-dialog" id="detail"><div class="body" id="detail-body"></div></dialog>
+</body>
+</html>

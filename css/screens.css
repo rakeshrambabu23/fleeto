@@ -1,0 +1,54 @@
+/* Customers, Team, Reports. Loads after tokens.css + dashboard.css */
+.table-wrap{overflow-x:auto}
+.data-table{inline-size:100%;border-collapse:collapse;font-size:14px;min-inline-size:640px}
+.data-table th{font:400 11px var(--mono);letter-spacing:1.2px;color:var(--muted);text-align:start;padding:12px 24px;border-block:1px solid var(--line);background:var(--ivory);white-space:nowrap}
+.data-table td{padding:16px 24px;border-block-end:1px solid var(--line);vertical-align:middle}
+.data-table tr:last-child td{border-block-end:0}
+.data-table tbody tr:hover{background:#fdfbf6}
+.cell-person{display:flex;align-items:center;gap:12px;text-align:start}
+.cell-person strong{display:block;font-weight:500}
+.cell-person small{display:block;font-size:12px;color:var(--muted)}
+.row-open{font-weight:500;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
+.toolbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 24px 18px;flex-wrap:wrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{padding:7px 14px;border-radius:999px;border:1px solid var(--line);font-size:13px;font-weight:500;color:var(--muted);background:white}
+.chip[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:white}
+.chip:not([aria-pressed="true"]):hover{background:var(--soft)}
+.filter-search{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:8px;padding:8px 12px;inline-size:260px;max-inline-size:100%;background:white}
+.filter-search input{border:0;outline:0;inline-size:100%;font-size:13px;background:transparent}
+.filter-search svg{inline-size:16px;block-size:16px;color:var(--muted)}
+.filter-search:focus-within{border-color:var(--gold-dark)}
+.screen-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin-block-end:28px}
+.tech-card{background:white;border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:16px;text-align:start}
+.tech-card:hover{box-shadow:var(--shadow)}
+.tech-head{display:flex;align-items:center;gap:14px}
+.tech-head .avatar{inline-size:46px;block-size:46px;font-size:14px;background:var(--gold-tint)}
+.tech-head strong{display:block;font:600 17px var(--display);letter-spacing:-.4px}
+.tech-head small{font-size:12px;color:var(--muted)}
+.tech-head .status{margin-inline-start:auto}
+.meter{block-size:8px;border-radius:99px;background:var(--soft);overflow:hidden}
+.meter>i{display:block;block-size:100%;border-radius:99px;background:var(--navy)}
+.meter.gold>i{background:var(--gold)}
+.meter-label{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-block-end:8px}
+.mini-jobs{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.mini-jobs li{display:flex;align-items:center;gap:10px;font-size:13px;padding:10px 12px;border-radius:8px;background:var(--ivory)}
+.mini-jobs time{font:400 11px var(--mono);color:var(--muted);min-inline-size:62px}
+.mini-jobs .status{font-size:10px}
+.bars{display:grid;gap:16px;padding:4px 24px 26px}
+.bar-row{display:grid;grid-template-columns:130px 1fr 52px;align-items:center;gap:14px;font-size:13px}
+.bar-row span:last-child{text-align:end;font-weight:500}
+.report-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-block-end:28px}
+.empty-note{padding:36px 24px;text-align:center;color:var(--muted);font-size:14px}
+.screen-dialog{inline-size:min(520px,calc(100vw - 32px));border:1px solid var(--line);border-radius:16px;padding:0;color:var(--navy);box-shadow:var(--shadow)}
+.screen-dialog::backdrop{background:#0a162866}
+.screen-dialog .body{padding:26px}
+.screen-dialog h2{font:600 24px var(--display);letter-spacing:-.8px;margin-block:8px 4px}
+.screen-dialog h3{font:400 11px var(--mono);letter-spacing:1.4px;color:var(--muted);margin-block:22px 10px}
+.kv{display:grid;gap:8px;font-size:14px}
+.kv div{display:flex;justify-content:space-between;gap:16px;padding-block:8px;border-block-end:1px solid var(--line)}
+.kv span:first-child{color:var(--muted)}
+.dialog-close{float:inline-end}
+@media(max-width:850px){.report-grid{grid-template-columns:1fr}.bar-row{grid-template-columns:100px 1fr 44px}.data-table th,.data-table td{padding-inline:16px}.toolbar{padding-inline:16px}}
+.filter-search{display:flex!important;flex-direction:row;align-items:center;gap:8px!important;margin:0}
+.filter-search input{border:0!important;padding:0!important;min-block-size:0;block-size:auto;box-shadow:none!important;background:transparent!important}
+.status{margin-inline-start:0}.tech-head .status{margin-inline-start:auto}

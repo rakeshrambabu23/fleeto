@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Customers · Fleeto</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Syne:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/tokens.css?v=10"><link rel="stylesheet" href="css/dashboard.css?v=10"><link rel="stylesheet" href="css/screens.css?v=1"><script src="js/config.js"></script><script defer src="js/sample-data.js?v=1"></script><script defer src="js/screens.bundle.js?v=2"></script></head>
+<body data-page="customers">
+<div id="boot" style="font:15px/1.6 'DM Sans',system-ui,sans-serif;max-width:560px;margin:15vh auto;padding:24px;color:#0A1628">Loading your workspace…</div>
+<script>
+setTimeout(function(){if(window.__screens)return;var b=document.getElementById('boot');if(!b)return;
+var f=location.protocol==='file:';
+b.innerHTML='<strong>This screen couldn’t start.</strong><br><br>'+(f?'You opened it by double-clicking the file. Browsers block the scripts this way. Run a local server in the project folder (<code>python3 -m http.server 8000</code>), then open <code>http://localhost:8000/customers.html</code>. Or deploy it to Cloudflare Pages.':'The scripts didn’t load. Check that <code>js/screens.js</code>, <code>js/data.js</code>, <code>js/ui.js</code>, <code>css/screens.css</code> and <code>data/sample-data.json</code> are all in the right folders.');},2500);
+</script></body></html>

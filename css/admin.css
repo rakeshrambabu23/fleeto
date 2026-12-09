@@ -1,0 +1,31 @@
+/* Fleeto admin: login + dashboard. Loads after tokens.css / home.css / dashboard.css / screens.css */
+.admin-login{min-block-size:100vh;display:grid;place-items:center;padding:24px;background:var(--navy);background-image:radial-gradient(ellipse at 20% 0%,rgba(200,160,74,.18),transparent 55%)}
+.admin-card{inline-size:100%;max-inline-size:420px;background:var(--ivory);border-radius:18px;padding:36px 34px 30px;box-shadow:0 30px 80px rgba(0,0,0,.35)}
+.admin-brand{display:flex;align-items:center;justify-content:space-between;margin-block-end:26px}
+.admin-pill{font:400 10px var(--mono);letter-spacing:.12em;color:var(--gold-dark);background:var(--gold-tint);padding:5px 9px;border-radius:5px}
+.admin-card h1{font:600 32px/1.05 var(--display);letter-spacing:-.05em;margin:0 0 8px}
+.admin-card h1 span{color:var(--gold)}
+.admin-card .auth-lead{margin-block-end:24px;font-size:14px}
+.admin-back{display:block;margin-block-start:22px;font-size:13px;color:var(--muted)}
+.admin-back:hover{color:var(--navy)}
+
+.admin-top{block-size:68px;background:var(--navy);color:white;display:flex;align-items:center;justify-content:space-between;gap:16px;padding-inline:28px;position:sticky;inset-block-start:0;z-index:5}
+.admin-top .brand-left{display:flex;align-items:center;gap:14px}
+.admin-top .wordmark{color:white;font-size:24px}
+.admin-top .admin-pill{background:rgba(200,160,74,.18);color:#E5C77F}
+.admin-top .who{display:flex;align-items:center;gap:14px;font-size:13px;color:#C9D0DC}
+.admin-top button.out{border:1px solid rgba(255,255,255,.25);background:transparent;color:white;border-radius:8px;padding:8px 14px;font-size:13px}
+.admin-top button.out:hover{background:rgba(255,255,255,.1)}
+.admin-page .content{padding-block-start:32px}
+.admin-actions{display:flex;gap:10px;flex-wrap:wrap}
+.btn-sm{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:8px;border:1px solid var(--line);background:white;font-size:13px;font-weight:500;color:var(--navy)}
+.btn-sm:hover{border-color:var(--navy)}
+.btn-sm svg{inline-size:16px;block-size:16px}
+.tag{display:inline-flex;align-items:center;font-size:12px;font-weight:600;padding:4px 10px;border-radius:99px;white-space:nowrap}
+.tag.green{background:var(--green-tint);color:var(--green)}
+.tag.amber{background:var(--amber-tint);color:var(--amber-text)}
+.tag.grey{background:var(--navy-tint);color:var(--muted)}
+.muted-cell{color:var(--muted);font-size:13px}
+.admin-note{font-size:12px;color:var(--muted);padding:14px 24px;border-block-start:1px solid var(--line)}
+.admin-error{margin:24px 0;padding:20px;border:1px solid #f1c9b6;background:var(--red-tint);border-radius:12px;color:var(--red)}
+@media(max-width:700px){.admin-top{padding-inline:16px}.admin-top .who span{display:none}}
