@@ -1,4 +1,4 @@
-const CONTACT_EMAIL = 'you@example.com';
+const CONTACT_EMAIL = (window.FLEETO_CONFIG && window.FLEETO_CONFIG.contactEmail) || 'you@example.com';
 
 (() => {
   'use strict';
