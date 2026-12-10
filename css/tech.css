@@ -32,3 +32,19 @@ h1{margin:0;font:600 38px/1.05 var(--display);letter-spacing:-.05em}h1 span{colo
 .toast{position:fixed;inset-inline:16px;inset-block-end:calc(20px + env(safe-area-inset-bottom,0px));max-inline-size:420px;margin-inline:auto;background:var(--navy);color:#fff;padding:13px 16px;border-radius:12px;text-align:center;font-size:14px;opacity:0;transform:translateY(12px);pointer-events:none;transition:.2s}
 .toast.show{opacity:1;transform:none}.toast.bad{background:var(--red)}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.mapcard{max-inline-size:560px;margin:14px auto 0;padding:0 16px}
+.mapcard[hidden]{display:none}
+.map-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-block-end:8px}
+.share{border:1px solid var(--line);background:#fff;border-radius:99px;padding:7px 14px;font-size:13px;font-weight:600;color:var(--navy)}
+.share.on{background:var(--green-tint);border-color:var(--green);color:var(--green)}
+#map{block-size:260px;border-radius:16px;border:1px solid var(--line);overflow:hidden;background:#f0eee6}
+.map-note{margin:8px 2px 0;font-size:12px;color:var(--muted);min-block-size:16px}
+.stop-pin i{display:grid;place-items:center;inline-size:26px;block-size:26px;border-radius:50%;background:#fff;border:3px solid var(--navy);font:700 12px var(--body);color:var(--navy);box-shadow:0 2px 8px #0a162840}
+.stop-pin.on_the_way i,.stop-pin.in_progress i{background:var(--gold);border-color:var(--gold-dark)}
+.stop-pin.done i{background:var(--green);border-color:#0e6a54;color:#fff}
+.me-pin i{display:block;inline-size:18px;block-size:18px;border-radius:50%;background:#2563eb;border:3px solid #fff;box-shadow:0 0 0 6px rgba(37,99,235,.25)}
+.job-actions{display:flex;gap:8px;margin-block-start:12px}
+.job-actions a,.job-actions button{flex:1;text-align:center;padding:11px 10px;border-radius:10px;border:1px solid var(--line);background:#fff;font-size:14px;font-weight:600;color:var(--navy);text-decoration:none}
+.addr-btn{display:inline-block;margin-block:2px 8px;padding:0;border:0;background:none;text-align:start;color:var(--navy);font-weight:500;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
+.dist{font-size:13px;color:var(--muted);margin-inline-start:6px}

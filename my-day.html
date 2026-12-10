@@ -10,12 +10,19 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Syne:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
   <link rel="stylesheet" href="css/tech.css">
   <script src="js/config.js"></script>
+  <script src="vendor/leaflet/leaflet.js" defer></script>
   <script src="js/tech.bundle.js" defer></script>
 </head>
 <body>
   <header class="bar"><a class="logo" href="my-day.html">fleeto<span>.</span></a><div class="bar-actions"><button id="refresh" type="button">Refresh</button><button id="sign-out" type="button">Sign out</button></div></header>
+  <section class="mapcard" id="mapcard" hidden>
+    <div class="map-head"><strong>Today’s route</strong><button id="share" type="button" class="share">Share my location</button></div>
+    <div id="map" role="region" aria-label="Map of today’s visits"></div>
+    <p class="map-note" id="map-note"></p>
+  </section>
   <main id="app"><p class="sub pad">Loading your visits…</p></main>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>
