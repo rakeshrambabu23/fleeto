@@ -70,3 +70,11 @@ body:has(dialog[open]),body:has(.sidebar.open){overflow:hidden}
 .cal-key{margin:14px 0 0;font-size:12px;color:var(--muted);display:flex;align-items:center;gap:8px}
 .cal-key b{background:var(--gold-tint);color:var(--gold-dark);border-radius:99px;padding:1px 7px;font-size:11px}
 .cal-key i{inline-size:7px;block-size:7px;border-radius:50%;background:var(--amber);display:inline-block}
+
+/* Billing banner */
+.billing-bar{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px 14px;padding:9px 20px;font-size:13px;background:var(--navy-tint);color:var(--navy);border-block-end:1px solid var(--line)}
+.billing-bar.warn{background:var(--amber-tint);color:var(--amber-text)}
+.billing-bar.bad{background:var(--red-tint);color:var(--red)}
+.billing-bar em{font-style:normal;font-weight:600}
+.bill-btn{border:0;border-radius:7px;background:var(--navy);color:#fff;padding:6px 12px;font-size:12px;font-weight:600;cursor:pointer}
+.bill-btn[disabled]{opacity:.6}
