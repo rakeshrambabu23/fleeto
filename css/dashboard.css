@@ -78,3 +78,5 @@ body:has(dialog[open]),body:has(.sidebar.open){overflow:hidden}
 .billing-bar em{font-style:normal;font-weight:600}
 .bill-btn{border:0;border-radius:7px;background:var(--navy);color:#fff;padding:6px 12px;font-size:12px;font-weight:600;cursor:pointer}
 .bill-btn[disabled]{opacity:.6}
+
+a.bill-btn{text-decoration:none;display:inline-block}
